@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LTI ROLL INFORMATION</title>
+
+<link rel="icon" href="favicon.ico">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f2027;
+color:white;
+text-align:center;
+overflow-x:hidden;
+display:flex;
+flex-direction:column;
+min-height:100vh;
+}
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+.header{
+padding:50px 20px 20px;
+}
+
+.header h1{
+font-size:36px;
+animation:glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+
+from{
+text-shadow:0 0 10px #00f2ff;
+}
+
+to{
+text-shadow:0 0 30px #00f2ff;
+}
+
+}
+
+.search-box{
+margin-top:25px;
+}
+
+.search-box input{
+padding:12px;
+width:240px;
+border:none;
+border-radius:30px;
+outline:none;
+text-align:center;
+}
+
+.search-box button{
+padding:12px 18px;
+border:none;
+border-radius:30px;
+margin-left:8px;
+background:#00f2ff;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+}
+
+.search-box button:hover{
+background:white;
+transform:scale(1.05);
+}
+
+.result-card{
+margin-top:30px;
+display:inline-block;
+padding:20px;
+border-radius:15px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+animation:fadeIn 0.6s ease-in-out;
+max-width:320px;
+width:90%;
+}
+
+.result-card img{
+width:110px;
+height:110px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(15px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.notice-container{
+width:90%;
+max-width:750px;
+margin:40px auto;
+background:white;
+color:black;
+border-radius:10px;
+padding:12px;
+overflow:hidden;
+font-weight:bold;
+}
+
+.notice{
+white-space:nowrap;
+display:inline-block;
+animation:scroll 20s linear infinite;
+font-weight:bold;
+}
+
+@keyframes scroll{
+
+from{
+transform:translateX(100%);
+}
+
+to{
+transform:translateX(-100%);
+}
+
+}
+
+/* BADGES */
+
+.red-badge,
+.blue-badge,
+.purple-badge{
+
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:18px;
+height:18px;
+margin-left:6px;
+color:white;
+font-size:10px;
+border-radius:50%;
+
+}
+
+.red-badge{
+background:#ff0000;
+}
+
+.blue-badge{
+background:#1877F2;
+}
+
+.purple-badge{
+background:#a020f0;
+}
+
+.paper-section{
+margin-top:50px;
+padding:20px;
+}
+
+details{
+width:90%;
+max-width:700px;
+margin:15px auto;
+background:rgba(255,255,255,0.08);
+border-radius:12px;
+padding:10px;
+backdrop-filter:blur(10px);
+}
+
+summary{
+cursor:pointer;
+font-size:18px;
+font-weight:600;
+padding:10px;
+}
+
+.paper-buttons{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+margin-top:10px;
+}
+
+.paper-buttons button{
+padding:10px 18px;
+border:none;
+border-radius:30px;
+background:#00f2ff;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+}
+
+.paper-buttons button:hover{
+background:white;
+transform:scale(1.05);
+}
+
+.paper-card{
+margin:20px auto;
+max-width:350px;
+padding:20px;
+border-radius:15px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+}
+
+.paper-card img{
+width:100%;
+border-radius:12px;
+margin-top:10px;
+}
+
+.paper-card button{
+margin-top:15px;
+padding:10px 20px;
+border:none;
+border-radius:30px;
+background:#00f2ff;
+cursor:pointer;
+font-weight:600;
+}
+
+.dev-section{
+margin-top:auto;
+padding:20px 10px;
+background:#0a0f1c;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+
+.dev-title{
+font-size:13px;
+letter-spacing:1px;
+margin-bottom:15px;
+opacity:0.6;
+}
+
+.social-icons{
+display:flex;
+justify-content:center;
+gap:25px;
+}
+
+.social-icons a{
+font-size:22px;
+color:#00f2ff;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+transform:translateY(-6px) scale(1.2);
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<div class="header">
+
+<h1>
+
+LTI ROLL INFORMATION
+
+</h1>
+
+</div>
+
+
+
+<div class="search-box">
+
+<input
+type="text"
+id="roll"
+placeholder="Enter 5-7 digit roll">
+
+<button onclick="searchStudent()">
+
+Search
+
+</button>
+
+</div>
+
+
+
+<div id="result"></div>
+
+
+
+<div class="notice-container">
+
+<div
+class="notice"
+id="noticeText">
+
+🔔 Loading Notice...
+
+</div>
+
+</div>
+
+
+
+
+<!-- QUESTIONS -->
+
+<div class="paper-section">
+
+<h2>
+
+📚 Questions
+
+</h2>
+
+<div id="folders">
+
+⏳ Loading folders...
+
+</div>
+
+<div id="questionResult"></div>
+
+</div>
+
+
+
+
+<footer class="dev-section">
+
+<div class="dev-title">
+
+Developed By Mr Ghost
+
+</div>
+
+<div class="social-icons">
+
+<a href="#">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-youtube"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-telegram"></i>
+</a>
+
+</div>
+
+</footer>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<script>
+
+particlesJS("particles-js",{
+
+particles:{
+
+number:{
+value:60
+},
+
+size:{
+value:3
+},
+
+move:{
+speed:2
+},
+
+line_linked:{
+enable:true
+}
+
+}
+
+});
+
+</script>
+
+
+
+
+<script type="module">
+
+/* FIREBASE */
+
+import {
+
+initializeApp
+
+}
+
+from
+
+"https://www.gstatic.com/firebasejs/12.9.0/firebase-app.js";
+
+
+import {
+
+getFirestore,
+doc,
+getDoc
+
+}
+
+from
+
+"https://www.gstatic.com/firebasejs/12.9.0/firebase-firestore.js";
+
+
+
+/* SUPABASE */
+
+import {
+
+createClient
+
+}
+
+from
+
+"https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm";
+
+
+
+/* FIREBASE CONFIG */
+
+const firebaseConfig={
+
+apiKey:"YOUR_API_KEY",
+
+authDomain:"student-bc460.firebaseapp.com",
+
+projectId:"student-bc460"
+
+};
+
+
+const app=
+initializeApp(firebaseConfig);
+
+const db=
+getFirestore(app);
+
+
+
+/* SUPABASE */
+
+const supabase=
+createClient(
+
+"https://itlyxqibtgszcjvclyyz.supabase.co",
+
+"sb_publishable_A8I8YAqScNadJkS87rYB9w_C-9Mvhvn"
+
+);
+
+
+
+
+/* NOTICE */
+
+async function loadNotice(){
+
+const snap=
+
+await getDoc(
+
+doc(db,"notice","main")
+
+);
+
+document.getElementById(
+"noticeText"
+)
+
+.innerText=
+
+snap.exists()
+
+?
+
+"📢 "+snap.data().text
+
+:
+
+"📢 No Notice Available";
+
+}
+
+loadNotice();
+
+
+
+
+/* SEARCH STUDENT */
+
+window.searchStudent=
+
+async function(){
+
+
+const roll=
+
+document.getElementById(
+"roll"
+).value;
+
+
+
+if(
+roll.length<5 ||
+roll.length>7
+){
+
+alert(
+"Roll must be 5-7 digits"
+);
+
+return;
+
+}
+
+
+
+const snap=
+
+await getDoc(
+
+doc(db,"students",roll)
+
+);
+
+
+
+document.getElementById(
+"result"
+)
+
+.innerHTML=
+
+snap.exists()
+
+?
+
+`
+
+<div class="result-card">
+
+<img src="${snap.data().photo}">
+
+<h3>
+
+${snap.data().name}
+
+${
+snap.data().role==="owner"
+
+? '<span class="red-badge"><i class="fa-solid fa-check"></i></span>'
+
+: snap.data().role==="fd"
+
+? '<span class="blue-badge"><i class="fa-solid fa-check"></i></span>'
+
+: snap.data().role==="mod"
+
+? '<span class="purple-badge"><i class="fa-solid fa-check"></i></span>'
+
+: ""
+
+}
+
+</h3>
+
+<p>
+<b>Roll:</b>
+${snap.data().roll}
+</p>
+
+<p>
+<b>Registration:</b>
+${snap.data().registration || "N/A"}
+</p>
+
+<p>
+<b>Batch:</b>
+${snap.data().batch || "N/A"}
+</p>
+
+<p>
+<b>Year:</b>
+${snap.data().year}
+</p>
+
+<p>
+<b>Mobile:</b>
+${snap.data().mobile}
+</p>
+
+<p>
+<b>Blood:</b>
+${snap.data().blood}
+</p>
+
+<p>
+<b>Department:</b>
+${snap.data().department}
+</p>
+
+</div>
+
+`
+
+:
+
+`
+
+<div class="result-card">
+
+❌ No student found
+
+</div>
+
+`;
+
+};
+
+
+
+
+/* LOAD FOLDERS */
+
+async function loadFolders(){
+
+
+const {
+
+data,
+error
+
+}
+
+=
+
+await supabase
+
+.from(
+"question_papers"
+)
+
+.select(
+"semester,year,category"
+);
+
+
+
+if(error){
+
+document.getElementById(
+"folders"
+).innerHTML=
+
+"❌ Failed";
+
+return;
+
+}
+
+
+
+if(!data.length){
+
+document.getElementById(
+"folders"
+).innerHTML=
+
+"❌ No Folder Found";
+
+return;
+
+}
+
+
+
+let grouped={};
+
+
+
+data.forEach(
+
+item=>{
+
+grouped[
+item.semester
+]
+
+??=
+
+{};
+
+
+
+grouped[
+item.semester
+][
+item.year
+]
+
+??=
+
+[];
+
+
+
+if(
+
+!grouped[
+item.semester
+][
+item.year
+]
+
+.includes(
+item.category
+)
+
+){
+
+grouped[
+item.semester
+][
+item.year
+]
+
+.push(
+item.category
+);
+
+}
+
+}
+
+);
+
+
+
+let html="";
+
+
+
+for(
+
+let semester
+
+in grouped
+
+){
+
+html+=`
+
+<details>
+
+<summary>
+
+📂 ${semester}
+
+</summary>
+
+`;
+
+
+
+for(
+
+let year
+
+in grouped[
+semester
+]
+
+){
+
+
+html+=`
+
+<details>
+
+<summary>
+
+📁 ${year}
+
+</summary>
+
+<div class="paper-buttons">
+
+`;
+
+
+
+grouped[
+semester
+][
+year
+]
+
+.forEach(
+
+category=>{
+
+
+html+=`
+
+<button
+
+onclick="loadQuestions(
+
+'${semester}',
+
+'${year}',
+
+'${category}'
+
+)">
+
+${category}
+
+</button>
+
+`;
+
+}
+
+);
+
+
+
+html+=`
+
+</div>
+
+</details>
+
+`;
+
+}
+
+
+
+html+=`
+
+</details>
+
+`;
+
+}
+
+
+
+document.getElementById(
+"folders"
+).innerHTML=
+
+html;
+
+}
+
+loadFolders();
+
+
+
+
+/* LOAD QUESTIONS */
+
+window.loadQuestions=
+
+async function(
+
+semester,
+year,
+category
+
+){
+
+
+document.getElementById(
+"questionResult"
+).innerHTML=
+
+"⏳ Loading...";
+
+
+
+const {
+
+data,
+error
+
+}
+
+=
+
+await supabase
+
+.from(
+"question_papers"
+)
+
+.select("*")
+
+.eq(
+"semester",
+semester
+)
+
+.eq(
+"year",
+year
+)
+
+.eq(
+"category",
+category
+)
+
+.order(
+"created_at",
+{
+ascending:false
+}
+);
+
+
+
+if(error){
+
+document.getElementById(
+"questionResult"
+).innerHTML=
+
+"❌ Failed";
+
+return;
+
+}
+
+
+
+if(!data.length){
+
+document.getElementById(
+"questionResult"
+).innerHTML=
+
+"❌ No File Found";
+
+return;
+
+}
+
+
+
+let html="";
+
+
+
+data.forEach(
+
+item=>{
+
+
+html+=`
+
+<div class="paper-card">
+
+<h3>
+
+${item.subject || "No Subject"}
+
+</h3>
+
+<p>
+📚 ${item.semester}
+</p>
+
+<p>
+📅 ${item.year}
+</p>
+
+<p>
+📁 ${item.category}
+</p>
+
+${
+item.image_url
+
+?
+
+`<img src="${item.image_url}">`
+
+:
+
+""
+}
+
+<br>
+
+<a
+href="${item.file_url}"
+target="_blank">
+
+<button>
+
+Open File
+
+</button>
+
+</a>
+
+</div>
+
+`;
+
+}
+
+);
+
+
+
+document.getElementById(
+"questionResult"
+).innerHTML=
+
+html;
+
+};
+
+</script>
+
+</body>
+</html>
